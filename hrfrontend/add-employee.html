@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="SUH-Logov5.png" alt="Company Logo">
+    </div>
+    <a href="index.html">Dashboard</a>
+    <a href="add-employee.html" class="active">Add Employee</a>
+    <a href="employee-list.html">Employee List</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="payroll.html">Payroll</a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <header class="header">
+      <h1>Add Employee</h1>
+      <div class="user-login">
+        <span id="username">HR</span>
+        <div class="profile-circle">H</div>
+        <button onclick="location.href='login.html'">Login</button>
+      </div>
+    </header>
+
+    <section class="add-employee-container">
+      <form id="employeeForm" class="form-grid" enctype="multipart/form-data">
+
+        <input type="text" id="empName" placeholder="Full Name" name="name" required />
+        <input type="email" id="empEmail" placeholder="Email" name="email" required />
+        <select id="empGender" name="gender" required>
+          <option value="">Gender</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+        <input type="text" id="empDesignation" placeholder="Designation" name="designation" required />
+        <input type="text" id="empDepartment" placeholder="Department" name="department" required />
+        <input type="text" id="empOrigin" placeholder="Origin Country" name="originCountry" required />
+        
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="empDOB" name="dob" required />
+        </div>
+
+        <input type="text" id="empFather" placeholder="Father's Name" name="fatherName" required />
+        <input type="text" id="empContact" placeholder="Contact Number" name="contact" required />
+        <input type="text" id="empResidential" placeholder="Residential Address" name="residentialAddress" required />
+        <input type="text" id="empPermanent" placeholder="Permanent Address" name="permanentAddress" required />
+
+        <div class="form-group">
+          <label for="doj">Date of Joining</label>
+          <input type="date" id="empDOJ" name="doj" required />
+        </div>
+
+        <input type="text" id="empVisaNum" placeholder="Visa Number" name="visaNumber" required />
+        <input type="file" id="empVisaCopy" accept="image/*" name="visaCopy" required />
+        <input type="text" id="empPassportNum" placeholder="Passport Number" name="passportNumber" required />
+        <input type="file" id="empPassportCopy" accept="image/*" name="passportCopy" required />
+
+        <div class="form-group">
+          <label for="empPhoto">Employee Photo</label>
+          <input type="file" accept="image/*" name="empPhoto" id="empPhoto" required />
+          <label for="empContract">Contract Document</label>
+          <input type="file" accept="image/*" name="empContract" id="empContract" required />
+        </div>
+
+        <input type="number" id="empSalary" placeholder="Basic Salary" name="salary" required />
+
+        <select id="empStatus" name="status" required>
+          <option value="">Status</option>
+          <option value="Active">Active</option>
+        </select>
+
+        <button type="submit" class="add-btn">Add Employee</button>
+      </form>
+    </section>
+
+  </main>
+</div>
+
+<script src="add-employee.js"></script>
+</body>
+</html>

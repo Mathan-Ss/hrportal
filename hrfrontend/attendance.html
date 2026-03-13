@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Attendance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="main">
+  <button class="back-btn" onclick="location.href='index.html'">← Back</button>
+
+  <h2>Employee Attendance</h2>
+
+  <div class="attendance-controls">
+    <label for="attendanceDate">Select Date:</label>
+    <input type="date" id="attendanceDate" />
+    <button id="loadEmployeesBtn">Load Employees</button>
+  </div>
+
+  <table class="attendance-table">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Employee Name</th>
+        <th>Status</th>
+        <th>Overtime Hours</th>
+      </tr>
+    </thead>
+    <tbody id="attendanceTableBody">
+      <!-- Rows will be injected here -->
+    </tbody>
+  </table>
+
+  <button id="saveAttendanceBtn" class="save-btn">Save Attendance</button>
+</div>
+
+<script src="attendance.js"></script>
+</body>
+</html>
