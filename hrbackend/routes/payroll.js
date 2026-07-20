@@ -27,7 +27,8 @@ router.get("/", (req, res) => {
 
     const payroll = employees.map(emp => {
       const empAttendance = attendance.filter(a => {
-        if (a.empId !== emp.id) return false;
+        if (String(a.empId) !== String(emp.id))
+          return false;
         const d = new Date(a.date);
         return d.getMonth() + 1 === month && d.getFullYear() === year;
       });

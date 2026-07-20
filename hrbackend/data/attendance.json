@@ -76,5 +76,29 @@
     "status": "Present",
     "dayType": "Weekday",
     "overtimeHours": 0
+  },
+  {
+    "empId": 1769758552997,
+    "name": "Lokhitha Sridar",
+    "date": "2026-06-01",
+    "status": "Present",
+    "dayType": "Weekday",
+    "overtimeHours": 0
+  },
+  {
+    "empId": 1769770012536,
+    "name": "fghj",
+    "date": "2026-06-01",
+    "status": "Present",
+    "dayType": "Weekday",
+    "overtimeHours": 0
+  },
+  {
+    "empId": 1770098273487,
+    "name": "mad",
+    "date": "2026-06-01",
+    "status": "Present",
+    "dayType": "Weekday",
+    "overtimeHours": 0
   }
 ]

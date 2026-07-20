@@ -2,29 +2,29 @@
   {
     "empId": 1769758552997,
     "name": "Lokhitha Sridar",
-    "month": 1,
+    "month": 6,
     "year": 2026,
     "basicSalary": "9876.00",
     "absentDays": 0,
     "absentDeduction": "0.00",
-    "overtimeAmount": "82.30",
-    "finalSalary": "9958.30"
+    "overtimeAmount": "0.00",
+    "finalSalary": "9876.00"
   },
   {
     "empId": 1769770012536,
     "name": "fghj",
-    "month": 1,
+    "month": 6,
     "year": 2026,
     "basicSalary": "8789.00",
     "absentDays": 0,
     "absentDeduction": "0.00",
-    "overtimeAmount": "109.86",
-    "finalSalary": "8898.86"
+    "overtimeAmount": "0.00",
+    "finalSalary": "8789.00"
   },
   {
     "empId": 1770098273487,
     "name": "mad",
-    "month": 1,
+    "month": 6,
     "year": 2026,
     "basicSalary": "0.00",
     "absentDays": 0,
